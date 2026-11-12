@@ -21,7 +21,7 @@
           <li>Implemented UI with game designers, and managed <b>CMS</b> integration.</li>
         </ul>
         <div class="career-meta" style="margin-top:1.2rem;">
-          <h4 class="career-position">Junior Gameplay Programmer</h4>
+          <h4 class="career-position">Gameplay Programmer</h4>
           <span class="career-years">2022 - 2023</span> |
           <span class="career-total">Total: 1 year</span>
         </div>
