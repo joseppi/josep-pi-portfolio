@@ -1,32 +1,30 @@
 <template>
   <section class="view-section">
     <h1>About Me</h1>
-    <p><b>Phone:</b> +34 696-800-470 &nbsp;</p>
-    <p><b>Email:</b> josep.pi.serra@gmail.com &nbsp;</p>
-    <p><b>Location:</b> Barcelona, Spain &nbsp;</p>
-    <p><b>GitHub:</b> 
-      <a href="https://github.com/joseppi" target="_blank" rel="noopener" aria-label="GitHub" class="github-link">
-      <svg width="30" height="30" viewBox="0 2 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="12" cy="12" r="12" fill="#222"/>
-        <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.48 2 2 6.58 2 12.26c0 4.48 2.87 8.28 6.84 9.63.5.09.68-.22.68-.48 0-.24-.01-.87-.01-1.7-2.78.61-3.37-1.36-3.37-1.36-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1.01.07 1.54 1.06 1.54 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85.004 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z" fill="#fff"/>
-      </svg>    
-    </a>
+    <div class="contact-strip">
+      <span><b>Location:</b> Barcelona, Catalonia, Spain (EU work authorization)</span>
+      <span><b>Email:</b> <a href="mailto:josep.pi.serra@gmail.com">josep.pi.serra@gmail.com</a></span>
+      <span><b>Phone:</b> +34 696-800-470</span>
+      <span><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/josep-pi-serra/" target="_blank" rel="noopener">linkedin.com/in/josep-pi-serra</a></span>
+      <span><b>GitHub:</b> <a href="https://github.com/joseppi" target="_blank" rel="noopener">github.com/joseppi</a></span>
+    </div>
+
+    <h2>Hi, I'm Josep Pi Serra!</h2>
+    <p>
+      I'm a <b>Software Engineer</b> with <b>4+ years of commercial C# and OOP experience</b>, currently focusing my career on <b>Python Backend and Applied AI engineering</b> through PontIA's AI, Cloud Computing &amp; DevOps programme.
+    </p>
+    <p>
+      Most recently, I served as the sole programmer and designer in a 5-person team shipping <router-link to="/possessedkingdom"><b><u>Possessed Kingdom v1.0</u></b></router-link> commercially on Steam in 7 languages (95% positive reviews across demo and launch; 180+ verified press and creator features), complete with live GameAnalytics production telemetry and custom dashboards.
+    </p>
+    <p>
+      I value clean architecture, open communication, constructive code reviews, and collaborative problem-solving. Outside of engineering, here is a bit more about what keeps me energized:
     </p>
 
-    <h2>Hi, I'm Josep Pi!</h2>
-    <p>I am a game developer who loves studying and building <b>easy-to-understand but hard-to-master games</b>. Creating a puzzle-like games where players can create their own levels and share them with others is my dream.</p>    
-    <p>For the past year, I have been working towards that goal by developing my game, <router-link to="/trustnogod"><b><u>Trust no God</u></b></router-link>. Playtesting and the overall feedback have been great, and I am excited about its future.</p>
-    <p>I am a collaborative and supportive team member who values open communication and constructive feedback. 
-      I enjoy working with others to solve problems and believe that the best results come from combining different perspectives and skills. 
-      My positive attitude, adaptability, and passion <b>helped me find people to work on </b>
-      <router-link to="/trustnogod"><b><u>Trust no God</u></b></router-link>
-      and I will be eternally grateful for every single one of them.
-    </p>
     <div class="about-grid">
       <div class="about-row">
         <div class="about-video-embed">
-          <iframe 
-            src="https://www.youtube.com/embed/XrA5OH9hFFk" 
+          <iframe
+            src="https://www.youtube.com/embed/XrA5OH9hFFk"
             title="Piano YouTube Short"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -36,77 +34,81 @@
         </div>
         <div class="about-task">
           <div class="youtube-channel-link-centered">
-            <h3>Piano, YouTube & Teaching</h3>
+            <h3>Piano, YouTube &amp; Teaching</h3>
             <a class="youtube-channel-link" href="https://www.youtube.com/@JosepPi" target="_blank" rel="noopener" aria-label="YouTube Piano Channel">
-              <img src="/youtube-icon.svg" alt="YouTube Channel" class="youtube-icon" />
+              <img :src="base + 'youtube-icon.svg'" alt="YouTube Channel" class="youtube-icon" />
             </a>
           </div>
-          <p>I have been <b>playing piano for many years.</b> Along the way, I have <b>taught piano to others</b> and helped them discover the joy of music the same way my teachers did this for me.
-            I created a YouTube channel to share my music and to keep track of my progress as years go by.
+          <p>
+            I have been <b>playing piano for many years</b> and taught piano to children and teenagers alongside university. I run a YouTube channel to share music and track my progress over the years.
           </p>
         </div>
       </div>
+
       <div class="about-row">
         <div class="about-task left">
-          <h3>Sports & Self-Care</h3>
-          <p>I enjoy sports, especially <b>ping pong</b> and <b>basketball</b>. I also take pride in taking care of myself. Staying active and healthy is an important part of my life.</p>
+          <h3>Sports &amp; Self-Care</h3>
+          <p>I enjoy sports, especially <b>ping pong</b> and <b>basketball</b>. Staying active and taking care of my health is an important part of my routine.</p>
         </div>
         <div class="about-image sports-image"></div>
       </div>
+
       <div class="about-row">
         <div class="about-image strategy-chess-image"></div>
         <div class="about-task">
           <h3>Strategy Games</h3>
-          <p>I love strategy games like <b>Chess</b> or <b>Starcraft</b>. I find facinating the fact there are so many ways to achieve victory. 
-            Thankfully, I can still enjoy that freedom since I am not that good in any of them!</p>
-          <p><b>Fun fact:</b> the picture was taken when there was no electricity at home. Truly the perfect time to play some chess!</p>
+          <p>
+            I love strategy games like <b>Chess</b> and <b>StarCraft</b>. I find it fascinating how many different paths can lead to victory — thankfully I can still enjoy that freedom even without being a grandmaster!
+          </p>
+          <p><b>Fun fact:</b> this photo was taken during a blackout at home — the perfect excuse to play chess.</p>
         </div>
       </div>
+
       <div class="about-row" style="margin-bottom: 2rem;">
         <div class="about-task left">
-          <h3>Food & Cooking</h3>
-          <p>I absolutely love food! I occasionally <b>attend cooking classes</b> to expand my culinary knowledge, but above all, I just love eating and exploring new flavors.</p>
+          <h3>Food &amp; Cooking</h3>
+          <p>I love food and occasionally <b>attend cooking classes</b> to expand my culinary skills — above all, I enjoy exploring new flavors.</p>
         </div>
         <div class="about-image food-image"></div>
       </div>
     </div>
+
     <h2>Let's Talk!</h2>
-    <p>Interested in hiring or just talking about games? Feel free to book a time that works for you:</p>
-    <a href="https://calendly.com/josep-pi-serra/60min" target="_blank" rel="noopener"
-    style="text-decoration: none; color: #aaa; font-size: 1.25rem; font-weight: 500; display: inline-flex; align-items: center; gap: 0.5rem;">
+    <p>Looking for a Backend / Applied AI Software Engineer (or want to talk engineering and games)? Feel free to reach out or book a call:</p>
+    <a
+      href="https://calendly.com/josep-pi-serra/60min"
+      target="_blank"
+      rel="noopener"
+      style="text-decoration: none; color: #ff9800; font-size: 1.2rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem;"
+    >
       <h3>📅 Schedule a meeting</h3>
     </a>
-    
   </section>
 </template>
 
 <script setup>
-// Add any setup logic if needed
+const base = import.meta.env.BASE_URL
 </script>
 
 <style scoped>
-ul {
-  margin-top: 1.5rem;
-  padding-left: 1.2rem;
-}
-li {
-  margin-bottom: 0.7rem;
-  font-size: 1.1rem;
-}
-.icon-row {
+.contact-strip {
   display: flex;
-  flex-direction: row;
-  gap: 1.2rem;
-  justify-content: center;
-  align-items: center;
-  margin: 1.2rem 0 0.5rem 0;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.4rem;
+  background: #1a2128;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.8rem;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.6rem;
+  font-size: 0.95rem;
 }
-
-.github-link svg {
-  vertical-align: middle; /* Aligns with text */
-  margin-left: 8px; /* Adds small space */
+.contact-strip a {
+  color: rgba(255, 140, 0, 0.95);
+  text-decoration: none;
 }
-
+.contact-strip a:hover {
+  text-decoration: underline;
+}
 .about-grid {
   width: 100%;
   max-width: 1800px;
@@ -159,12 +161,6 @@ li {
   display: block;
   overflow: hidden;
 }
-.about-video-embed-wrapper {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.5rem;
-}
 .youtube-channel-link-centered {
   width: 100%;
   display: flex;
@@ -173,32 +169,14 @@ li {
   align-items: center;
   gap: 1.2rem;
 }
-.youtube-channel-label {
-  margin: 0;
-  font-size: 1.25rem;
-  font-weight: 600;
-  color: #fff;
-  text-align: right;
-  line-height: 1.2;
-}
-.youtube-channel-link {
-  display: inline-block;
-  margin: 0;
-  background: none !important;
-  color: inherit !important;
-}
-.youtube-channel-link:hover {
-  background: none !important;
-  color: inherit !important;
-}
-.youtube-channel-link:hover .youtube-icon {
-  transform: scale(1.2);
-}
 .youtube-icon {
   width: 2.8rem;
   height: 2.8rem;
   display: block;
-  transition: transform 0.18s cubic-bezier(0.4,0,0.2,1);
+  transition: transform 0.18s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.youtube-channel-link:hover .youtube-icon {
+  transform: scale(1.2);
 }
 @media (max-width: 720px) {
   .about-row {
@@ -206,7 +184,8 @@ li {
     align-items: center;
     gap: 1vw;
   }
-  .about-task.left, .about-task {
+  .about-task.left,
+  .about-task {
     order: 1;
     margin: 0;
     align-items: center;
@@ -215,7 +194,6 @@ li {
   .about-image {
     order: 2;
     max-width: 440px;
-    max-height: 440px;
   }
   .about-video-embed {
     order: 2;
@@ -229,14 +207,14 @@ li {
   background-image: url('/sports-basket.png');
   background-size: 150%;
   background-position: 50% 0%;
-  aspect-ratio: 695 / 1153;  
+  aspect-ratio: 695 / 1153;
   max-width: 220px;
 }
 .food-image {
   background-image: url('/food-college.png');
   background-size: cover;
   background-position: center;
-  aspect-ratio: auto;  
+  aspect-ratio: auto;
   max-width: 440px;
   width: 90%;
 }
@@ -245,15 +223,9 @@ li {
   background-size: cover;
   background-position: center;
   aspect-ratio: auto;
-  min-height: 280px;  
-  size: 90%;
+  min-height: 280px;
 }
 a u {
-  color: var(--vt-c-orange);
+  color: rgba(255, 140, 0, 0.95);
 }
-a:hover u {
-  color: rgba(255, 140, 0, 0.9);
-  border-bottom: 3px solid rgba(255, 140, 0, 0.9);
-  background: rgba(255, 140, 0, 0.158);
-}
-</style> 
+</style>
